@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billy Metz Ministries</title>
+<meta name="description" content="Free one-on-one discipleship for men, in person and online. Helping men know they're worthy in Christ, understand what they feel, and never walk alone.">
+<meta property="og:title" content="Billy Metz Ministries">
+<meta property="og:description" content="Helping men know they're worthy in Christ, understand what they feel, and never walk alone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a steady, grounded ministry for men; warm but serious
+   IDEA   a shoot from the stump (Isaiah 11:1): new growth from what looked finished
+   PICTURE Billy in a tall arch on a deep pine field, the shoot mark beside him
+   COLOUR pine green field, bone ground, sage support, ochre accent
+   TYPE   Newsreader display + Inter text
+   LAYOUT laptop: title left, arch portrait right, pine field edge to edge; phone: title, portrait, buttons */
+:root{color-scheme:light dark;
+--bg:light-dark(#F5F2EA,#0E1714);
+--card:light-dark(#FFFFFF,#16221D);
+--ink:light-dark(#15201B,#ECE8DD);
+--soft:light-dark(#4A5650,#B3BDB6);
+--line:light-dark(#DCD8CC,#2A3832);
+--pine:#1E3B30;--pine2:#2B5142;--sage:#C9D6C6;--ochre:#D4A43F;--ochreInk:light-dark(#8A6418,#E2B95C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,64px)}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:24px}
+p{margin:0 0 14px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.lede{font-size:19px;color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.gold{background:var(--ochre);color:#1A1608}
+.btn.gold:hover{background:#E2B550}
+.btn.line{border-color:currentColor}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.amt:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--pine);color:#F2EEE3;border-bottom:1px solid #2F5244}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Newsreader,serif;font-weight:600;font-size:21px;margin-right:auto}
+.brand svg{width:36px;height:36px;flex:none}
+nav .links{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav .links a{text-decoration:none;opacity:.88}
+nav .links a:hover{opacity:1;text-decoration:underline}
+nav .btn{min-height:42px;font-size:15px}
+/* hero */
+.hero{background:var(--pine);color:#F2EEE3;padding:clamp(40px,6vw,80px) max(5vw,16px) 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero .copy{padding-bottom:clamp(40px,6vw,88px)}
+.hero p.lede{color:#CFD8D0;margin:22px 0 30px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.line{color:#F2EEE3}
+.arch{position:relative;aspect-ratio:4/5;width:100%;max-width:470px;justify-self:center;margin-top:14px}
+.arch .shape{position:absolute;inset:0;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#355F4E,#24463A);border:2px solid #4C7766}
+.arch .ring{position:absolute;inset:-14px -14px 0;border-radius:999px 999px 0 0;border:2px solid var(--ochre);opacity:.7}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:999px 999px 0 0}
+.arch .seal{position:absolute;left:-18px;bottom:28px;width:104px;height:104px;border-radius:50%;background:var(--ochre);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.arch .seal svg{width:64px;height:64px}
+/* mission */
+.mission{background:var(--sage);color:#15201B}
+.mission .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:center}
+.mission .label{font-family:Newsreader,serif;font-size:24px;font-weight:600}
+.mission blockquote{margin:0;font-family:Newsreader,serif;font-size:clamp(24px,2.8vw,34px);line-height:1.25}
+/* three ways */
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.way{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.way svg{width:52px;height:52px;margin-bottom:16px}
+.way h3{margin-bottom:10px}
+.way ul{margin:6px 0 18px;padding-left:20px;color:var(--soft)}
+.way li{margin:4px 0}
+.way a.more{margin-top:auto;font-weight:600;color:var(--ochreInk);text-decoration:none}
+.way a.more:hover{text-decoration:underline}
+/* discipleship */
+.disc{background:var(--pine);color:#F2EEE3}
+.disc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.disc .lede{color:#CFD8D0;margin-top:18px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;background:#24463A;border:1px solid #35604F;border-radius:16px;padding:18px}
+.steps svg{width:56px;height:56px}
+.steps b{display:block;font-size:18px;margin-bottom:2px}
+.steps span{color:#CFD8D0;font-size:16px}
+.ages{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 28px}
+.ages span{border:1px solid #4C7766;border-radius:999px;padding:8px 14px;font-size:15px}
+/* show */
+.show .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.eps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.eps li{border-bottom:1px solid var(--line)}
+.eps a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 4px;text-decoration:none}
+.eps a:hover b{text-decoration:underline}
+.eps b{font-size:18px;display:block}
+.eps span{color:var(--soft);font-size:15px}
+.eps em{font-style:normal;font-weight:600;color:var(--ochreInk);white-space:nowrap}
+/* assessment + book */
+.duo{background:color-mix(in srgb,var(--sage) 35%,var(--bg))}
+.duo .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column}
+.panel h2{font-size:clamp(28px,3vw,38px);margin-bottom:14px}
+.panel p{color:var(--soft)}
+.code{display:inline-block;font-weight:700;letter-spacing:.04em;background:var(--ochre);color:#1A1608;border-radius:8px;padding:2px 10px}
+.panel .btn{margin-top:auto;align-self:flex-start}
+.book{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;align-items:start;margin-bottom:18px}
+.cover{aspect-ratio:2/3;background:var(--pine);border-radius:4px 10px 10px 4px;color:#F2EEE3;padding:12px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:6px 8px 0 color-mix(in srgb,var(--pine) 25%,transparent)}
+.cover b{font-family:Newsreader,serif;font-size:19px;line-height:1.05}
+.cover small{font-size:11px;color:#CFD8D0;line-height:1.3}
+.cover svg{width:34px;height:34px}
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.portrait{border-radius:22px;overflow:hidden;background:var(--sage);aspect-ratio:3/4}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.about h2{margin-bottom:18px}
+.about p{color:var(--soft);max-width:62ch}
+/* give */
+.give{background:var(--pine);color:#F2EEE3}
+.give .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.give .lede{color:#CFD8D0;margin-top:18px}
+.givebox{background:#F5F2EA;color:#15201B;border-radius:20px;padding:clamp(22px,3vw,34px)}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:#E4E0D3;border-radius:999px;padding:4px;margin-bottom:18px}
+.seg button{min-height:44px;border:0;border-radius:999px;background:transparent;font:600 16px Inter,sans-serif;color:#15201B;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--pine);color:#fff}
+.amts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.amt{min-height:52px;border:2px solid #CFCABA;border-radius:12px;background:#fff;font:700 18px Inter,sans-serif;color:#15201B;cursor:pointer}
+.amt[aria-pressed=true]{border-color:var(--pine);background:#E7EEE6}
+.givebox .btn{width:100%;margin-top:6px}
+.givebox small{display:block;color:#4A5650;margin-top:12px;font-size:14px}
+.ways-help{margin-top:26px;color:#CFD8D0;font-size:16px}
+/* connect */
+.connect .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
+form{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+#sent{display:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+#sent.show{display:block}
+footer{background:#13261F;color:#CFD8D0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+footer .brand{color:#F2EEE3;margin:0}
+footer nav{all:unset;display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:900px){
+.ways{grid-template-columns:1fr}
+.duo .wrap{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+nav .links{display:none}
+.hero .wrap,.mission .wrap,.disc .wrap,.show .wrap,.about .wrap,.give .wrap,.connect .wrap{grid-template-columns:1fr}
+.hero .copy{padding-bottom:8px}
+.arch{max-width:380px;order:2}
+.hero .ctas{order:3}
+.portrait{max-width:360px}
+}
+@media(max-width:480px){
+.amts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.row2{grid-template-columns:1fr}
+.book{grid-template-columns:96px minmax(0,1fr)}
+.brand span{font-size:18px}
+nav .btn{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* added: stats, order, values, partners, about quote */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:30px}
+@media(max-width:1000px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{border-top:3px solid var(--pine);padding-top:16px}
+.stat b{display:block;font-family:Newsreader,Georgia,serif;font-size:clamp(36px,3.8vw,52px);line-height:1;color:var(--pine);white-space:nowrap}
+:root[data-theme=dark] .stat b{color:var(--sage)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stat b{color:var(--sage)}}
+.stat p{margin:10px 0 6px;font-size:17px}
+.stat small{color:var(--soft);font-size:14px}
+.stat small a{color:inherit}
+.order{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.order article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.order svg{width:48px;height:48px;margin-bottom:12px}
+.order h3{margin-bottom:8px}
+.order p{color:var(--soft);margin:0}
+.order .tag{display:inline-block;font-size:14px;font-weight:600;color:var(--ochreInk);margin-bottom:6px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.note{background:#24463A;border:1px solid #35604F;border-radius:16px;padding:20px}
+.note b{display:block;font-size:18px;margin-bottom:4px}
+.note span{color:#CFD8D0;font-size:16px}
+.values{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:30px}
+.values article{border-top:3px solid var(--ochre);padding-top:14px}
+.values h3{font-size:22px;margin-bottom:6px}
+.values p{color:var(--soft);font-size:16px;margin:0}
+.quote{margin:0 0 22px;padding-left:20px;border-left:3px solid var(--ochre);font-family:Newsreader,Georgia,serif;font-size:clamp(21px,2.2vw,26px);line-height:1.35}
+.quote footer{all:unset;display:block;margin-top:10px;font:600 15px Inter,sans-serif;color:var(--soft)}
+.partners{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 4px}
+.partners span{border:1px solid #4C7766;border-radius:999px;padding:8px 14px;font-size:15px}
+@media(max-width:1000px){.values{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.order{grid-template-columns:1fr}}
+@media(max-width:600px){.stats,.split{grid-template-columns:1fr}.values{grid-template-columns:1fr}}
+/* Bible study */
+.study{background:color-mix(in srgb,var(--sage) 22%,var(--bg))}
+.study-head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end;margin-bottom:28px}
+.start{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ochre);border-radius:14px;padding:18px 20px;font-size:16px}
+.start b{display:block;margin-bottom:4px}
+.start span{color:var(--soft)}
+.start a{color:var(--ochreInk);font-weight:600}
+.months{display:flex;gap:8px;padding-bottom:6px;scroll-snap-type:x mandatory;overflow-x:auto;max-width:100%}
+.months button{flex:none;scroll-snap-align:start;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.months button[aria-selected=true]{background:var(--pine);border-color:var(--pine);color:#fff}
+.mhead{margin:22px 0 14px}
+.mhead small{display:block;color:var(--ochreInk);font-weight:600;font-size:14px;margin-bottom:4px}
+.mhead h3{font-size:28px}
+.mhead p{color:var(--soft);margin:6px 0 0;max-width:70ch}
+.weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.weeks button{text-align:left;min-height:64px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:15px/1.3 Inter,sans-serif;cursor:pointer;position:relative}
+.weeks button b{display:block;font-size:16px}
+.weeks button span{color:var(--soft);font-size:14px}
+.weeks button[aria-selected=true]{border-color:var(--pine);box-shadow:inset 0 0 0 1.5px var(--pine)}
+.weeks button.done::after{content:"\2713";position:absolute;top:10px;right:12px;color:var(--ochreInk);font-weight:700}
+.months button:focus-visible,.weeks button:focus-visible,.lesson button:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3.4vw,40px)}
+.lesson .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;align-items:baseline;margin-bottom:6px}
+.lesson .top small{color:var(--ochreInk);font-weight:600;font-size:14px}
+.lesson h3{font-size:clamp(28px,3vw,38px)}
+.lesson .word{font-family:Newsreader,Georgia,serif;font-size:clamp(19px,1.8vw,22px);line-height:1.45;margin:14px 0 24px;max-width:70ch}
+.lgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:26px}
+.lgrid div{background:color-mix(in srgb,var(--sage) 28%,var(--card));border-radius:14px;padding:18px}
+.lgrid b{display:block;margin-bottom:4px}
+.lgrid p{margin:0;color:var(--ink);font-size:16px}
+.lgrid .emo{font-family:Newsreader,Georgia,serif;font-size:24px;color:var(--pine);margin-bottom:4px;display:block}
+:root[data-theme=dark] .lgrid .emo{color:var(--sage)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lgrid .emo{color:var(--sage)}}
+.qs{margin:0 0 22px;padding:0;list-style:none;display:grid;gap:16px}
+.qs li{display:grid;gap:8px}
+.qs label{font-weight:600;font-size:17px}
+.qs textarea{min-height:88px}
+.lfoot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px}
+.lfoot .nav{display:flex;gap:10px}
+.lfoot button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.lfoot button.mark{background:var(--pine);border-color:var(--pine);color:#fff}
+.lfoot button.mark[aria-pressed=true]{background:var(--ochre);border-color:var(--ochre);color:#1A1608}
+.lfoot small{color:var(--soft);font-size:14px;flex-basis:100%}
+@media(max-width:900px){.study-head{grid-template-columns:1fr}.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.lgrid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mark" viewBox="0 0 64 64">
+      <path d="M32 40 C32 30 31 22 34 12" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M33.5 22 C40 17 47 18 50 21 C45 26 39 26 33.5 22Z" fill="currentColor"/>
+      <path d="M32.6 30 C26 25 19 26 16 29 C21 34 27 34 32.6 30Z" fill="currentColor"/>
+      <path d="M19 41 h26 l3 17 h-32 z" fill="currentColor"/>
+      <ellipse cx="32" cy="41" rx="13" ry="3.6" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg style="color:var(--ochre)"><use href="#mark"/></svg><span>Billy Metz Ministries</span></a>
+    <div class="links">
+      <a href="#discipleship">Discipleship</a>
+      <a href="#study">Bible Study</a>
+      <a href="#show">The Show</a>
+      <a href="#about">Billy's story</a>
+      <a href="#give">Partner</a>
+    </div>
+    <a class="btn gold" href="#connect">Meet with Billy</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1>You were never meant to carry it alone.</h1>
+      <p class="lede">Billy Metz Ministries walks one-on-one with men, especially young professionals, to help them know their worth in Christ, name what they feel and bring it to Jesus, and live with dignity instead of burning out alone.</p>
+      <div class="ctas">
+        <a class="btn gold" href="#connect">Meet with Billy</a>
+        <a class="btn line" href="#discipleship">How it works</a>
+      </div>
+      <p style="margin:18px 0 0;color:#CFD8D0;font-size:16px">Free one-on-one discipleship, in person or online.</p>
+    </div>
+    <div class="arch">
+      <div class="ring"></div>
+      <div class="shape"></div>
+      <img src="hero.webp" alt="Billy Metz with his hands on his head, overwhelmed" width="800" height="1000">
+      <div class="seal"><svg style="color:#1E3B30"><use href="#mark"/></svg></div>
+    </div>
+  </div>
+</header>
+
+<section class="band mission" aria-label="Mission">
+  <div class="wrap">
+    <div class="label">Our mission</div>
+    <blockquote>Helping men know they're worthy in Christ, understand what they feel, and never walk alone.</blockquote>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="wrap">
+    <h2>Men are burning out, and most are doing it alone.</h2>
+    <p class="lede" style="margin-top:14px">Many men measure their worth by performance or by checking the box. Either way, it burns them up, then burns them out. They numb what they feel, and few have another man to walk with them.</p>
+    <div class="stats">
+      <div class="stat"><b>1 in 4</b><p>young American men (15 to 34) felt lonely a lot of the previous day, among the loneliest young men in the Western world.</p><small><a href="https://news.gallup.com/poll/690788/younger-men-among-loneliest-west.aspx">Gallup, 2025</a></small></div>
+      <div class="stat"><b>5&times;</b><p>more men say they have no close friends than in 1990: 15%, up from 3%.</p><small><a href="https://www.americansurveycenter.org/why-mens-social-circles-are-shrinking">Survey Center on American Life</a></small></div>
+      <div class="stat"><b>13% &rarr; 28%</b><p>Depression among adults under 30 has more than doubled since 2017.</p><small><a href="https://news.gallup.com/poll/708221/depression-rate-remains-elevated.aspx">Gallup, 2026</a></small></div>
+      <div class="stat"><b>Nearly 80%</b><p>of suicides in the U.S. are men, though men are half the population.</p><small><a href="https://www.cdc.gov/suicide/facts/data.html">CDC</a></small></div>
+    </div>
+    <p style="margin:26px 0 0;color:var(--soft)">And most men don't ask for help: 65% say they're hesitant to seek help for stress, anxiety or depression. (<a href="https://newsroom.cigna.com/10-stats-about-mens-mental-health" style="color:inherit">Cleveland Clinic survey, via Cigna</a>)</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="order">
+  <div class="wrap">
+    <h2>How a man is mended</h2>
+    <p class="lede" style="margin-top:14px">It starts with who you are, then what you feel, then who walks with you.</p>
+    <div class="order">
+      <article>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v36M12 18h24" stroke="var(--pine)" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="18" r="3" fill="var(--ochre)"/></svg>
+        <span class="tag">First: spiritual</span>
+        <h3>Know who you are</h3>
+        <p>You are saved by grace through faith, not by your work. Your worth is in what Jesus did and who He says you are.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26c4-10 8-10 12 0s8 10 12 0 6-8 8-4" fill="none" stroke="var(--pine)" stroke-width="4" stroke-linecap="round"/><circle cx="40" cy="22" r="3" fill="var(--ochre)"/></svg>
+        <span class="tag">Then: emotional</span>
+        <h3>Name what you feel</h3>
+        <p>Emotions are messengers. Learn to name what's going on inside, breathe through it, and bring it to Jesus with Scripture as your foundation.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="16" r="6" fill="var(--sage)" stroke="var(--pine)" stroke-width="2.5"/><circle cx="32" cy="16" r="6" fill="var(--sage)" stroke="var(--pine)" stroke-width="2.5"/><path d="M5 40c0-8 5-13 11-13s11 5 11 13M21 40c0-8 5-13 11-13s11 5 11 13" fill="none" stroke="var(--pine)" stroke-width="2.5"/><path d="M19 33h10" stroke="var(--ochre)" stroke-width="3" stroke-linecap="round"/></svg>
+        <span class="tag">Then: relational</span>
+        <h3>Walk with brothers</h3>
+        <p>No man should carry it alone. Real change happens when another man keeps showing up.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band disc" id="discipleship">
+  <div class="wrap">
+    <div>
+      <h2>Free one-on-one discipleship</h2>
+      <p class="lede">Billy meets with men in person and online, one at a time, for a year. We open the Bible together, talk honestly about what you're carrying, and take one next step at a time.</p>
+      <div class="split">
+        <div class="note"><b>We give 49%. You bring 51%.</b><span>We'll walk with you and show you the way. Taking the steps is up to you.</span></div>
+        <div class="note"><b>Not a Christian yet?</b><span>That's completely fine. We'll walk you through how we think about burnout and what we believe can help.</span></div>
+      </div>
+      <p style="margin-top:24px"><a class="btn gold" href="#connect">Ask to meet with Billy</a></p>
+    </div>
+    <ol class="steps">
+      <li>
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="10" y="20" width="26" height="24" rx="5" fill="#C9D6C6"/><path d="M36 26h4a6 6 0 0 1 0 12h-4" fill="none" stroke="#C9D6C6" stroke-width="3"/><path d="M18 8c-3 4 3 6 0 10M26 8c-3 4 3 6 0 10" stroke="#D4A43F" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>
+        <div><b>Meet Billy</b><span>Coffee or a Zoom call. We start with your story and where you are right now.</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="19" fill="none" stroke="#C9D6C6" stroke-width="3"/><path d="M28 13l5 15-5 15-5-15z" fill="#D4A43F"/><circle cx="28" cy="28" r="2.5" fill="#1E3B30"/></svg>
+        <div><b>Take the assessment</b><span>See where you are across six areas of life, and where you want to go.</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 14c7-3 13-3 20 2v28c-7-5-13-5-20-2z" fill="#C9D6C6"/><path d="M48 14c-7-3-13-3-20 2v28c7-5 13-5 20-2z" fill="#C9D6C6"/><path d="M28 16v28" stroke="#1E3B30" stroke-width="2"/><path d="M38 10v12l3-2 3 2V10" fill="#D4A43F"/></svg>
+        <div><b>Walk together for a year</b><span>Scripture, honest conversation, prayer and accountability. Then retake the assessment and see what's changed.</span></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band duo" id="assessment">
+  <div class="wrap">
+    <div class="panel">
+      <h2>Find where you are.</h2>
+      <p>Sailors lost at sea use a fixed point to find where they are and how to get back to shore. The Living With Dignity Assessment works the same way. It's not a measure of how holy you are. It shows where you are, and maybe where you want to go.</p>
+      <p>Use code <span class="code">LID10</span> when you start.</p>
+      <a class="btn gold" href="https://assess.billymetzshow.com">Take the assessment</a>
+    </div>
+    <div class="panel">
+      <h2>Living With Dignity Bible Study</h2>
+      <p>A free, year-long study for men: one Scripture, one emotion and one practice each week, with questions to reflect on. Click any week and start.</p>
+      <p>Billy also teaches through his newsletter: short, honest lessons on worth, emotions and Scripture.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto"><a class="btn gold" href="#study" style="margin-top:0">Start the study</a><a class="btn line" href="#connect" data-topic="Get the newsletter" style="margin-top:0">Get the newsletter</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band study" id="study">
+  <div class="wrap">
+    <div class="study-head">
+      <div>
+        <h2>Living With Dignity Bible Study</h2>
+        <p class="lede" style="margin-top:14px">A year of weekly studies for men. Each week gives you a Scripture, one emotion to train, one small practice, and questions to reflect on. Study alone, with Billy, or with a couple of brothers.</p>
+      </div>
+      <div class="start">
+        <b>Before Week 1</b>
+        <span>Take the <a href="https://assess.billymetzshow.com">assessment</a> (code LID10) to see where you are, and start a one-line daily log: the strongest emotion of your day, named exactly, and what you did with it.</span>
+      </div>
+    </div>
+    <div class="months scroll" id="months" role="tablist" aria-label="Months"></div>
+    <div class="mhead" id="mhead"></div>
+    <div class="weeks" id="weeks" role="tablist" aria-label="Weeks"></div>
+    <article class="lesson" id="lesson" aria-live="polite"></article>
+  </div>
+</section>
+
+<section class="band show" id="show">
+  <div class="wrap">
+    <div>
+      <h2>The Billy Metz Show</h2>
+      <p class="lede" style="margin:16px 0 14px">We sit down with successful men to learn how they view success, and to understand and redefine what worthiness really is.</p>
+      <p style="color:var(--soft);margin:0 0 24px">Business owners, leaders, athletes and young professionals tell the truth about chasing success: what it cost them, what it didn't give them, and where faith came in. It's an honest place to start for any man, whether he's in church or not, and many of the men Billy walks with first found him through the show.</p>
+      <a class="btn gold" href="https://www.youtube.com/@BillyMetz12">Watch on YouTube</a>
+      <p style="margin-top:14px;font-size:15px;color:var(--soft)">More at <a href="https://www.billymetzshow.com">billymetzshow.com</a></p>
+    </div>
+    <ul class="eps">
+      <li><a href="https://www.youtube.com/@BillyMetz12/search?query=Brett%20Fleming"><div><b>Redefining Success</b><span>with Brett Fleming</span></div><em>37 min</em></a></li>
+      <li><a href="https://www.youtube.com/@BillyMetz12/search?query=Keegan%20Martin"><div><b>You Are Enough</b><span>with Keegan Martin</span></div><em>26 min</em></a></li>
+      <li><a href="https://www.youtube.com/@BillyMetz12/search?query=Ford%20Buckner"><div><b>Conversation with Ford Buckner</b><span>Episode 3</span></div><em>Watch</em></a></li>
+      <li><a href="https://www.youtube.com/@BillyMetz12/search?query=James%20Collins"><div><b>Conversation with James Collins</b><span>Episode 2</span></div><em>Watch</em></a></li>
+      <li><a href="https://www.youtube.com/@BillyMetz12/search?query=Mark%20Lichty"><div><b>Conversation with Mark Lichty</b><span>Episode 1</span></div><em>Watch</em></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div class="portrait"><img src="about.webp" alt="Billy Metz and Claire at a Dallas Cowboys game" width="800" height="1000"></div>
+    <div>
+      <h2>Billy's story</h2>
+      <blockquote class="quote">"I was a broken boy. Now I'm a mended man."<footer>Billy Metz</footer></blockquote>
+      <p>Billy is 25. For most of his life he never felt like he was enough. He didn't believe he was worthy of God's love, and that left him unsure of everything: his worth, God's love for him, his relationships and his friendships. He had no boundaries and couldn't put God first. He did and said things that didn't reflect God's heart.</p>
+      <p>Jesus met him there. Learning that his worth was already settled in Christ, and learning to name what he felt and bring it to God, changed everything.</p>
+      <p>Before ministry, Billy worked in sales and wrote <i>Dignity in Sales</i>, then built software to help first responders fight burnout. Now he walks with men who feel the way he used to, so they don't have to walk it alone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="values">
+  <div class="wrap">
+    <h2>What we stand on</h2>
+    <div class="values">
+      <article><h3>Dignity</h3><p>Every man is worthy in Christ and deserves to be seen as a whole person, not a role or a paycheck.</p></article>
+      <article><h3>Walking together</h3><p>No man should carry it alone. We keep showing up.</p></article>
+      <article><h3>Scripture</h3><p>God's Word is our foundation of truth, not our opinions.</p></article>
+      <article><h3>Grace and mercy</h3><p>We meet men where they are, with the same grace Jesus showed us.</p></article>
+      <article><h3>Accountability</h3><p>Love tells the truth. We help each other keep our word.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band give" id="give">
+  <div class="wrap">
+    <div>
+      <h2>Partner with us.</h2>
+      <p class="lede">Discipleship is free for every man who asks. Partners make that possible. Billy Metz Ministries is a 501(c)(3) nonprofit, so gifts are tax-deductible, and you'll get a receipt.</p>
+      <div class="partners" aria-label="Who partners with us">
+        <span>Men of all ages</span><span>Women who support men</span><span>Churches</span><span>Nonprofits</span><span>Companies</span>
+      </div>
+      <p class="ways-help">Not able to give right now? Pray for the men we walk with, refer a man who needs it, or share an episode.</p>
+    </div>
+    <div class="givebox">
+      <div class="seg" role="group" aria-label="Gift frequency">
+        <button type="button" id="once" aria-pressed="true">One time</button>
+        <button type="button" id="monthly" aria-pressed="false">Monthly</button>
+      </div>
+      <div class="amts" id="amts" role="group" aria-label="Gift amount"></div>
+      <a class="btn gold" id="giveBtn" href="#give">Give $100</a>
+      <small>Secure giving through Zeffy.</small>
+    </div>
+  </div>
+</section>
+
+<section class="band connect" id="connect">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk.</h2>
+      <p class="lede" style="margin-top:16px">Want to meet with Billy, get the newsletter, partner with the ministry, or be a guest on the show? Send a note and Billy will get back to you.</p>
+      <p style="color:var(--soft)">Email: <a href="mailto:hello@billymetzministries.org">hello@billymetzministries.org</a></p>
+    </div>
+    <div>
+      <form id="form">
+        <div class="row2">
+          <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
+          <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label for="topic">I'd like to
+          <select id="topic" name="topic">
+            <option>Meet with Billy (free)</option>
+            <option>Get the newsletter</option>
+            <option>Partner with the ministry</option>
+            <option>Bring Billy to my church or company</option>
+            <option>Be a guest on the show</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label for="msg">Message<textarea id="msg" name="msg" placeholder="Tell us a little about where you are."></textarea></label>
+        <button class="btn gold" type="submit" style="justify-self:start">Send message</button>
+      </form>
+      <div id="sent" role="status"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg style="color:var(--ochre)"><use href="#mark"/></svg><span>Billy Metz Ministries</span></a>
+    <nav aria-label="Footer">
+      <a href="#discipleship">Discipleship</a><a href="#study">Bible Study</a><a href="#assessment">Assessment</a><a href="#show">The Show</a><a href="#about">Billy's story</a><a href="#give">Partner</a><a href="#connect">Contact</a>
+    </nav>
+    <div>© 2026 Billy Metz Ministries · A 501(c)(3) nonprofit</div>
+  </div>
+</footer>
+
+<script>
+const MONTHS=[
+{m:1,dom:"Identity & Worth",title:"Beloved Before Achievement",focus:"The Father's voice comes before the works. Worth is received, not achieved.",lvl:"Name it"},
+{m:2,dom:"Identity & Worth",title:"Settling It Where Work Can't Touch It",focus:"From hearing the name to living from it: humility, gratitude and honest doubt.",lvl:"Name it"},
+{m:3,dom:"Surrender & Trust",title:"Loosening the Grip",focus:"Control is the tax a man pays for not trusting. Name the backup plan.",lvl:"Name it"},
+{m:4,dom:"Surrender & Trust",title:"Waiting Without Quitting",focus:"The long middle: perseverance, giving up vs. trusting, and rest.",lvl:"Name it"},
+{m:5,dom:"Emotional Honesty",title:"Naming What's Actually Happening",focus:"Read the whole emotion, and learn the pause.",lvl:"Read it & pause"},
+{m:6,dom:"Emotional Honesty",title:"The Buried Stuff",focus:"Grief, loneliness, anger and resentment: the emotions men bury.",lvl:"Read it & pause"},
+{m:7,dom:"Work, Ambition & Vanity",title:"Work as Worship, Held Loosely",focus:"Cultivate and guard: the difference between calling and scoreboard.",lvl:"Read it & pause"},
+{m:8,dom:"Work, Ambition & Vanity",title:"Rewriting the Scoreboard",focus:"Entitlement, arrogance and the rich fool: the scoreboard's inner circle.",lvl:"Read it & pause"},
+{m:9,dom:"Presence & Family",title:"Being Where Your Feet Are",focus:"Presence is the proof of love, and it's an emotional skill before it's a schedule skill.",lvl:"Dial it & lead with it"},
+{m:10,dom:"Presence & Family",title:"The Friction at Home",focus:"Impatience, annoyance and the older brother: leading your emotions in the rooms that matter most.",lvl:"Dial it & lead with it"},
+{m:11,dom:"Cultural Resistance",title:"Standing in a Culture Pulling the Other Way",focus:"Courage, holy indignation, and refusing contempt.",lvl:"Dial it & lead with it"},
+{m:12,dom:"Cultural Resistance",title:"Sent With a Rule of Life",focus:"The year becomes a life: your rule of life, your definition of success, and your emotion training plan.",lvl:"Dial it & lead with it"}
+];
+const WEEKS=[
+{w:1,m:1,ref:"Matthew 3:16–17",word:"Before a sermon, a miracle or a temptation, the Father speaks: \"This is my beloved Son.\" Jesus receives the name before the wilderness tests it.",card:"Dignity",drill:"Start a one-line daily log tonight: the strongest emotion of the day, named precisely, and what you did with it.",practice:"Before you touch your phone each morning, say one sentence: \"I am a deeply beloved son of the Most High God.\"",q:["The Father called Jesus beloved before He did anything. What do you believe you have to do before God is pleased with you?","Where did your worth rise or fall with your performance this week?","What was the strongest emotion in your log this week, named exactly?"]},
+{w:2,m:1,ref:"Ephesians 1",word:"Read it daily all month. Blessed, chosen, adopted, sealed: every verb is God's, none is ours. Mark every identity word.",card:"Pride",drill:"Name the emotion under one proud moment and one deflated moment this week.",practice:"Scoreboard fast: don't check one scoreboard (bank app, stats, likes) after 8 p.m.",q:["Which identity word in Ephesians 1 is hardest for you to believe about yourself? Why?","What did you reach for when you needed to feel like enough?","Where does pride show up in you as trying to prove your worth?"]},
+{w:3,m:1,ref:"Romans 8:15",word:"Not a spirit of slavery, but a Spirit of adoption. \"Abba\" is a family word, not a performance review.",card:"Shame",drill:"Catch one moment of shame. Write the sentence it spoke to you, then answer it in writing with Romans 8:15.",practice:"Tell one man one true sentence about where you actually are.",q:["Do you relate to God more like a slave or a son? What gives it away?","What sentence did shame speak to you this week, and how does Romans 8:15 answer it?","Who is one man you could tell the truth to about where you are?"]},
+{w:4,m:1,ref:"1 John 3:1",word:"\"See what kind of love the Father has given to us, that we should be called children of God, and so we are.\"",card:"Acceptance",drill:"Read your month of one-line logs. Circle the emotion that shows up most.",practice:"Write your sentence for the month: \"My worth is ___ because ___,\" in your own words.",q:["How is acceptance different from shame in the story it tells about you?","What emotion showed up most in your log this month, and what is it telling you?","Finish this: \"My worth is ___ because ___.\""]},
+{w:5,m:2,ref:"Psalm 42",word:"The psalmist preaches to his own soul: \"Why are you cast down, O my soul?\" He talks to his emotions instead of obeying them.",card:"Humility",drill:"Once this week, preach to your soul out loud, the way Psalm 42 does.",practice:"Receive one compliment without deflecting it or returning it. Just say \"thank you.\"",q:["What would it sound like to talk to your emotions instead of obeying them?","Where are you still trying to earn the name God already gave you?","Why is it hard for you to simply receive a compliment?"]},
+{w:6,m:2,ref:"Psalm 131",word:"\"I have calmed and quieted my soul\" like a weaned child: not needy, not striving, resting against the Father.",card:"Gratitude",drill:"Name three specific gifts a day, out loud, not just in a list.",practice:"Five unhurried minutes of quiet before your phone, with Psalm 131 open.",q:["What are you grasping for that a weaned child wouldn't?","What three specific gifts did you notice today?","What makes it hard for you to sit still before God?"]},
+{w:7,m:2,ref:"Luke 15:11–32",word:"Two sons, two scoreboards: the younger runs, the older keeps accounts. The Father runs to one and pleads with the other.",card:"Doubt",drill:"Name one doubt precisely this week instead of calling it failure. Doubt is information about something new, not a verdict on your worth.",practice:"Write down which son you are, and what the Father says to that son.",q:["Which son are you right now: the one who ran, or the one keeping accounts?","What does the Father say to that son in the story?","What is one doubt you've been calling failure?"]},
+{w:8,m:2,ref:"Isaiah 43:1–4",word:"\"Fear not, for I have redeemed you; I have called you by name, you are mine… you are precious in my eyes, and honored, and I love you.\"",card:"Self-compassion",drill:"When your inner critic speaks this week, answer it in the second person, the way a friend would.",practice:"Write your name into Isaiah 43 and read it aloud daily.",q:["How does it feel to read your own name in Isaiah 43?","What does your inner critic say most often, and how would a friend answer it?","What would change if you actually believed the last two months?"]},
+{w:9,m:3,ref:"Isaiah 30:1–18",word:"Judah runs to Egypt for horses and alliances. God's answer: \"In returning and rest you shall be saved; in quietness and in trust shall be your strength.\"",card:"Trust",drill:"Add one word to each log entry this week: what the emotion made you want to control.",practice:"Write down your \"Egypt\": the specific backup plan that makes God's provision optional. Carry it all month.",q:["What is your Egypt: the backup plan you run to instead of God?","What did your emotions push you to control this week?","What would \"returning and rest\" look like in your life right now?"]},
+{w:10,m:3,ref:"Matthew 6:25–34",word:"Jesus names anxiety three times and answers it with the Father's knowledge: \"Your heavenly Father knows.\" Anxiety is a sonship issue before it's a schedule issue.",card:"Anxiety & apprehension",drill:"Each time you worry, label which it is: anxiety (imagining harm you can't name) or apprehension (healthy concern about what's coming).",practice:"Pray with open hands daily, naming the specific worry and ending, \"Father, You know.\"",q:["Which is yours this week, anxiety or apprehension, and about what?","What would change if you really believed \"your heavenly Father knows\"?","What specific worry do you need to hand to God today?"]},
+{w:11,m:3,ref:"Psalm 56",word:"\"When I am afraid, I put my trust in you.\" David doesn't wait for the fear to leave; he trusts while afraid. God keeps count of every tear.",card:"Fear",drill:"Write one fear as a sentence: \"I am afraid that ___.\" Then read Psalm 56 over it.",practice:"Do the one small thing fear has been postponing: the call, the conversation, the application.",q:["Finish this sentence: \"I am afraid that ___.\"","What is fear trying to protect you from?","What did you do this week, not just feel, about the thing you've been avoiding?"]},
+{w:12,m:3,ref:"Exodus 14",word:"\"Fear not, stand firm, and see the salvation of the LORD… The LORD will fight for you, and you have only to be silent.\" The sea in front, the army behind, and the command is stillness.",card:"Worried & stressed",drill:"\"Stressed\" isn't one emotion; it's a bundle. Three times this week, dig one level down: fear? urgency? apprehension?",practice:"Make one decision this week without a backup plan. Small, real, unhedged.",q:["When you say \"stressed,\" what's really underneath it?","Where did you stand firm this week instead of scrambling?","What would it look like to be still and let God fight for you?"]},
+{w:13,m:4,ref:"Psalm 62",word:"\"For God alone my soul waits in silence.\" God alone is rock, salvation and fortress, spoken while enemies plot.",card:"Resignation",drill:"Write one honest paragraph: where are you resigned, and is it trust or quitting?",practice:"Ten minutes of silence before God daily. No requests. Waiting is the practice.",q:["Where have you given up and called it peace?","Is your waiting trust, or quitting?","What was it like to sit in silence before God with no requests?"]},
+{w:14,m:4,ref:"Habakkuk 3",word:"The fields are empty and the stalls are bare, \"yet I will rejoice in the LORD.\" Joy chosen with no evidence in hand.",card:"Hope",drill:"Write one hope sentence daily: \"Though ___, yet I will ___.\"",practice:"Name the empty field in your life and pray Habakkuk 3 over it out loud.",q:["What's your empty field: the place with no evidence?","Finish this: \"Though ___, yet I will ___.\"","How is hope in a Person different from hoping the odds work out?"]},
+{w:15,m:4,ref:"Romans 5:3–5",word:"Suffering produces endurance, endurance produces character, character produces hope, \"and hope does not put us to shame.\" The chain is slow.",card:"Perseverance",drill:"Mark each day in your log that you simply kept going. Continuing is data.",practice:"Keep the one commitment you'd most like to quit this week, and tell a brother before, not after.",q:["What are you enduring right now, and what is it making in you?","What commitment do you most want to quit?","Where can you see God building character through something hard?"]},
+{w:16,m:4,ref:"Philippians 4:11–13",word:"\"I have learned in whatever situation I am to be content.\" Learned: contentment is a trained skill.",card:"Equanimity",drill:"Read four months of your log in one sitting. Circle your three most frequent emotions. These are your home emotions.",practice:"Take one true rest day: no work messages, no scoreboard.",q:["What are your three home emotions?","Re-read your Month 1 worth sentence. Has it moved from believed to lived?","What would contentment look like in your situation right now?"]},
+{w:17,m:5,ref:"Psalm 32",word:"\"When I kept silent, my bones wasted away.\" Silence about what's inside costs the body; confession restores.",card:"Honesty",drill:"Learn the pause: before acting on a strong emotion, wait ten minutes and ask, \"What's the emotion underneath this, and what happened in the last hour?\"",practice:"Write or say three true sentences a day, starting with \"Today I am…\" Don't clean them up.",q:["What have you kept silent about that is wearing you down?","What is one true sentence about how you are today?","When did the ten-minute pause help you this week?"]},
+{w:18,m:5,ref:"Psalm 51",word:"David's confession has no excuses and no image management. Honesty this clean is what makes restoration possible.",card:"Guilt",drill:"For each guilt moment: what story is it telling? Is it true? Then confess it, or dismiss the false charge.",practice:"Make one confession this week: to God in prayer and, where someone was wronged, to that person.",q:["Is the guilt you're carrying true guilt, or a false charge?","What did confession cost you, and what did it give back?","Who do you need to make something right with?"]},
+{w:19,m:5,ref:"Genesis 3",word:"The first cover-up: fig leaves, hiding, blame. And God comes walking, asking, \"Where are you?\"",card:"Denial",drill:"Catch one denial this week in the act, the \"it's fine,\" and write down what it was protecting.",practice:"Once a day, answer \"How are you?\" honestly, to someone safe, with a real emotion word.",q:["If God asked you \"Where are you?\" today, what would you honestly say?","What are you most tempted to call \"fine\" right now?","What are your fig leaves?"]},
+{w:20,m:5,ref:"Psalm 13 & John 11:35",word:"\"How long, O LORD?\" is prayed, not suppressed. And Jesus, at a grave He is about to empty, weeps anyway. Sadness is not a faith failure.",card:"Sadness",drill:"Sit with one sadness this week for ten minutes, un-numbed: no phone, no drink, no work sprint.",practice:"Pray Psalm 13 in your own words: complaint, request, then \"but I have trusted.\"",q:["What does it mean to you that Jesus wept?","What are you sad about that you've never said out loud?","What do you usually reach for to numb sadness?"]},
+{w:21,m:6,ref:"Psalm 88",word:"The one psalm that ends in darkness. Scripture makes room for the man whose story hasn't resolved yet, and teaches him to keep praying anyway.",card:"Grief",drill:"Name one loss you've never grieved (a dream, a season, a version of yourself) and write one honest paragraph about it.",practice:"Pray Psalm 88 as it is this week, without fixing the ending.",q:["What loss have you never grieved?","How does it help to know the Bible includes a prayer that doesn't resolve?","What would it look like to keep praying in the dark?"]},
+{w:22,m:6,ref:"Genesis 2:18 & Ecclesiastes 4:9–12",word:"\"It is not good that the man should be alone\" was spoken before sin existed. Loneliness is design information, not weakness.",card:"Loneliness",drill:"Each lonely moment this week, name the root (shame, guilt, anger?) before you reach for the scroll.",practice:"Start one unhurried conversation with a friend: no agenda, no phone.",q:["When do you feel most alone, and what do you usually do with it?","Who are the two or three men who would \"lift you up\" if you fell?","What makes it hard for you to reach out first?"]},
+{w:23,m:6,ref:"Jonah 4 & Ephesians 4:26",word:"Jonah is furious at God's mercy, and God asks, \"Do you do well to be angry?\" Paul allows anger but forbids letting the sun go down on it.",card:"Anger",drill:"Use the ten-minute pause on every anger spike. Log the value underneath it: justice? respect? rest?",practice:"Handle one anger before sundown: name it to God, and to the person if it belongs there.",q:["What value is your anger guarding?","Do you do well to be angry? Where yes, and where no?","What anger are you carrying past sundown?"]},
+{w:24,m:6,ref:"Genesis 50:15–21 & Ephesians 4:31–32",word:"Joseph has every reason and every power to repay, and he weeps and refuses. Put away bitterness; forgive, as you were forgiven.",card:"Resentment",drill:"Write down one name and one debt. What is carrying it costing you each week?",practice:"Take one forgiveness step: a prayer that names the debt released. Retake the assessment this week.",q:["Who are you keeping a debt list for?","What is carrying that resentment costing you?","Since your first assessment, which area moved and which didn't?"]},
+{w:25,m:7,ref:"Genesis 2:15",word:"God puts the man in the garden \"to work it and keep it.\" The Hebrew word for work also means serve and worship. Work is worship and stewardship before it's income.",card:"Enthusiasm",drill:"Log which hours of work felt like worship and which felt like scoreboard. Notice the emotions differ.",practice:"Before work, one sentence: \"Today I cultivate and guard; the results are God's.\"",q:["What part of your work is worship, and what part is just the scoreboard?","How do you feel differently in those two kinds of hours?","What would change if the results really were God's?"]},
+{w:26,m:7,ref:"Ecclesiastes 2",word:"Solomon builds everything and audits it: \"Vanity of vanities… there was nothing to be gained under the sun.\" An honest report on achievement from a man who had it all.",card:"Dissatisfaction",drill:"When dissatisfaction spikes after a win, ask: what did I expect this win to give me?",practice:"Write your own Ecclesiastes line: \"I built ___ hoping it would give me ___.\"",q:["Finish this: \"I built ___ hoping it would give me ___.\"","What win left you feeling empty?","What are you chasing now that you think will finally be enough?"]},
+{w:27,m:7,ref:"Mark 6:30–31 & Exodus 20:8–10",word:"Jesus to working men at peak demand: \"Come away… and rest a while.\" Sabbath is written into creation: rest as resistance, not reward.",card:"Boredom & laziness",drill:"Log your rest honestly: real rest vs. numbing. Phone counts as numbing.",practice:"One real Sabbath block: half a day, no work messages, no scoreboard, one thing that restores you.",q:["What do you do instead of resting?","What actually restores you, and what just numbs you?","Why does rest feel like something you have to earn?"]},
+{w:28,m:7,ref:"Nehemiah 6:1–9",word:"Distracted mid-build, Nehemiah answers: \"I am doing a great work and I cannot come down.\" Passion with a spine.",card:"Passion",drill:"Notice one moment where passion needed the brakes, not the accelerator. Log what you did.",practice:"Write your \"great work\" sentence, and one thing you'll decline this month to protect it.",q:["What is the great work you can't come down from?","What will you say no to this month to protect it?","Where has unchecked passion hurt the people around you?"]},
+{w:29,m:8,ref:"Luke 12:13–21",word:"The rich fool builds bigger barns for a soul required that night. His sin isn't wealth; it's a scoreboard with no one else and no God in it.",card:"Entitlement",drill:"Catch \"I deserve\" in your log (traffic, service, home) and translate it: what did you actually need?",practice:"One act of unseen generosity this week, money or time, told to no one.",q:["Where does \"I deserve\" run your week?","What are your bigger barns?","How did it feel to give without anyone knowing?"]},
+{w:30,m:8,ref:"Philippians 2:3–11",word:"The mind of Christ: status held and not clutched. \"He emptied himself.\" The antidote to ambition isn't smaller dreams; it's open hands.",card:"Arrogance",drill:"Each evening ask: \"Would I still do today's biggest push if no one ever knew?\" Log the honest answer.",practice:"Take the low seat once: the unglamorous task, the credit given away, speaking last.",q:["Would you still do your biggest push if no one ever knew?","Where do you clutch status?","What did taking the low seat teach you?"]},
+{w:31,m:8,ref:"1 Timothy 6:6–10",word:"\"Godliness with contentment is great gain.\" The love of money has \"pierced\" many, wandering from the faith.",card:"Overwhelmed",drill:"\"Overwhelmed\" is a bundle. Dig each one to its root (urgency, obligation, anxiety, fear, sacrifice) and pause ten minutes before saying yes to anything.",practice:"Define \"enough\" in writing (a number, a house, a schedule) before the culture defines it for you.",q:["What is \"enough\" for you, in writing?","When you feel overwhelmed, what's usually underneath it?","Where is the love of money quietly pulling you?"]},
+{w:32,m:8,ref:"Ecclesiastes 5:10–20",word:"\"He who loves money will not be satisfied with money,\" and yet the same chapter calls enjoying your work \"the gift of God.\" Receive the work as a gift; hold the fruit loosely.",card:"Dial back one scoreboard emotion",drill:"Pick entitlement, arrogance or dissatisfaction. Deliberately turn it down once this week. Rate its intensity 1–10 before and after.",practice:"Rewrite your scoreboard: \"Success, for me, is now measured by ___.\" Keep it for Month 12.",q:["Finish this: \"Success, for me, is now measured by ___.\"","What old measure of success are you retiring?","Looking back since Week 17, is the pause becoming a habit?"]},
+{w:33,m:9,ref:"Luke 10:38–42",word:"Martha is \"distracted with much serving\"; Mary is seated and present. Jesus doesn't rebuke the work; He names the distraction. One thing is necessary.",card:"Compassion",drill:"Before you walk in the door each day, take sixty seconds in the car: whose day am I walking into? Turn compassion up before the moment.",practice:"Start a transition ritual between work and home: a walk, a song, a prayer at the door.",q:["Who gets your leftovers, and what would they say?","Are you more Martha or Mary right now?","What will your transition ritual be?"]},
+{w:34,m:9,ref:"Romans 12:15 & John 11",word:"\"Weep with those who weep.\" Jesus knows the resurrection is minutes away, and still stops, is deeply moved, and weeps with Mary and Martha first. Presence before solutions.",card:"Empathy & sympathy",drill:"In one conversation, reflect before responding: \"It sounds like you're carrying ___.\" Let it land before fixing anything.",practice:"One unhurried block with your people, scheduled like revenue, phone in another room.",q:["What do you usually do instead of weeping with someone: fix, flee or phone?","Why do you think Jesus wept when He knew what He was about to do?","Who needs your presence more than your solutions?"]},
+{w:35,m:9,ref:"Ruth 1",word:"\"Where you go I will go\": loyalty spoken in a season of grief, with nothing to gain. And Boaz: kindness that notices the outsider.",card:"Kindness & obligation",drill:"Log one obligation this week. Can it become a chosen kindness, or should it honestly be released?",practice:"Turn one obligation into a gift: do it on purpose, and say nothing about it.",q:["Where is obligation poisoning a love in your life?","What's the difference between kindness and obligation, even when it's the same act?","Who is the outsider you could notice this week?"]},
+{w:36,m:9,ref:"Mark 5:21–43",word:"On His way to a dying girl, Jesus is interrupted, and stops fully for the one in front of Him, and still arrives. Hurry is the enemy of presence, not urgency.",card:"Sacrifice",drill:"Log each interruption this week and grade your response: resentment, tolerance or welcome.",practice:"Ask your person, \"When did you feel like you really had me this week?\" Don't argue with the answer.",q:["What answer did you get when you asked, \"When did you feel like you really had me?\"","How do you usually respond to interruptions?","What are you always rushing toward?"]},
+{w:37,m:10,ref:"James 1:19–20 & Galatians 5:22–23",word:"\"Quick to hear, slow to speak, slow to anger.\" Patience is listed as fruit: grown, not summoned.",card:"Impatience",drill:"Home version of the pause: ten seconds, one breath, name the emotion silently before you speak.",practice:"Slow one daily routine on purpose (the drive, dinner, bedtime) as training.",q:["Where does impatience leak at home, and who pays for it?","What helps you be slow to speak?","What fruit is God growing in you right now?"]},
+{w:38,m:10,ref:"Luke 15:25–32",word:"The older brother stands outside the party, annoyed at grace, keeping accounts. The Father comes out to him too, and the story ends mid-conversation. Does he go in?",card:"Annoyance",drill:"When you get defensive in a conversation at home, dig that night: was it fear, shame, guilt or something else?",practice:"Settle one account early: name an annoyance kindly before it becomes a grudge.",q:["Are you going in to the party, or standing outside with the accounts?","What are you defensive about at home?","What annoyance do you need to name kindly this week?"]},
+{w:39,m:10,ref:"Proverbs 15 & 17",word:"\"A soft answer turns away wrath.\" \"Better a dry morsel with quiet than a house full of feasting with strife.\" The emotional weather of a home is its real wealth.",card:"Tolerance",drill:"In one moment of friction, turn tolerance up on purpose before you respond. Rate intensity 1–10 before and after.",practice:"One unhurried meal, no phones, one question everyone answers.",q:["What's the emotional weather in your house right now, honestly?","When did a soft answer change a moment for you?","What question will you ask at your table?"]},
+{w:40,m:10,ref:"Deuteronomy 6:4–9",word:"God's words are taught \"when you sit in your house, and when you walk by the way, and when you lie down, and when you rise.\" Formation happens in the ordinary minutes.",card:"Choosing emotions to repair trust",drill:"Before one important conversation, choose the two emotions you need to build or repair trust.",practice:"Make the one repair you owe: the apology, the return, the conversation.",q:["What repair does your presence owe someone?","Which two emotions do you need to bring to that conversation?","Where are the ordinary minutes you could use to pass on your faith?"]},
+{w:41,m:11,ref:"Daniel 3",word:"Three men, one furnace, no hedging: \"Our God is able… but if not, we will not serve your gods.\" Courage that doesn't need the outcome guaranteed.",card:"Courage & boldness",drill:"Name one \"but if not\" stand your life requires right now. Write the fear honestly beside it.",practice:"Take the one small public stand you've been putting off, kindly, in the room where it costs something.",q:["What's your furnace, and what's your \"but if not\"?","What fear sits beside it?","What does it look like to stand firm and stay kind?"]},
+{w:42,m:11,ref:"Micah 6:8 & Amos 5:21–24",word:"Let justice roll down like waters. God is bored by worship that ignores it. Anger at the right things is a holy emotion.",card:"Indignation",drill:"Audit one indignation this week: is it aimed at a wrong, or at a person?",practice:"One concrete act of justice or mercy for someone who can't repay it.",q:["What makes you indignant, and is it the right thing?","Is your anger aimed at wrongs or at people?","Who could you serve this week who can't pay you back?"]},
+{w:43,m:11,ref:"Matthew 9:36 & Romans 12:9–21",word:"Jesus sees the crowds and has compassion: harassed and helpless, not enemies. Bless, don't curse; overcome evil with good.",card:"Contempt",drill:"When contempt rises for a person or group, name the value you fear is threatened, then pray for that person by name.",practice:"Comparison fast: one week, no outrage media, no scoreboard feeds. Log what your emotions do with the quiet.",q:["Where has contempt become your default setting?","Who do you need to pray for by name?","What did your emotions do with the quiet?"]},
+{w:44,m:11,ref:"Nehemiah 8",word:"A people rebuild a wall and their worship at once, weeping at the Word, then feasting: \"The joy of the LORD is your strength.\"",card:"Exhausted",drill:"Dig to the root of exhaustion daily (hopelessness, disappointment, apathy, resignation) and match the remedy: rest for the body, grief for disappointment, confession for apathy.",practice:"Celebrate once, on purpose: a feast, a table, your people. Joy as resistance.",q:["What's usually the root when you're exhausted?","When was the last time you celebrated on purpose?","How is the joy of the Lord different from happiness?"]},
+{w:45,m:12,ref:"Joshua 1",word:"\"Be strong and courageous… for the LORD your God will be with you wherever you go.\" The command comes with a presence, not a pep talk.",card:"Confidence",drill:"Do one thing this week from confidence: no audience, no announcement.",practice:"Start your rule of life: the daily, weekly and monthly rhythms from this year that actually held.",q:["What are you confident about now that you weren't in Month 1?","How is confidence from God's presence different from pride in your performance?","Which practices from this year actually stuck?"]},
+{w:46,m:12,ref:"Acts 1–2 & 4",word:"The same men who hid now speak boldly. They prayed for boldness, and it was given (Acts 4:29–31).",card:"Curiosity",drill:"Lead one conversation this week by choosing your emotions first.",practice:"Write your own definition of success in one paragraph, building on your Week 32 rewrite.",q:["What is your definition of success now?","Which three emotions help you strengthen relationships?","Where do you need to pray for boldness?"]},
+{w:47,m:12,ref:"2 Timothy 1:6–7",word:"\"God gave us a spirit not of fear but of power and love and self-control.\" Paul's whole emotion curriculum in one verse.",card:"Optimism vs. hope",drill:"Build your emotion training plan: your go-to emotions, the two that hijack you, and how you'll turn each one up or down.",practice:"Finish your rule of life and training plan. Put both where you'll see them daily.",q:["Which two emotions hijack you most, and what's your plan for each?","What are your go-to emotions, and when do you use each?","Where do you need power, love or self-control this week?"]},
+{w:48,m:12,ref:"Matthew 28:18–20 & Isaiah 43",word:"The year ends where it began: a name given and a presence promised, now carried by men who have trained for it. \"I am with you always.\"",card:"Loyalty",drill:"Retake the assessment and compare it with your first one.",practice:"Read your definition of success and your rule of life out loud to a brother, and let him pray over you.",q:["Who are you now that you weren't at the start, and what's your evidence?","What will keep you loyal to these practices now that the year is done?","Who is the next man you could walk with?"]}
+];
+
+{
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+  const mEl=document.getElementById('months'),hEl=document.getElementById('mhead'),wEl=document.getElementById('weeks'),lEl=document.getElementById('lesson');
+  let cur=1;
+  const fromHash=()=>{const m=/^#week-(\d+)$/.exec(location.hash);const n=m?Number(m[1]):0;return n>=1&&n<=48?n:0};
+  const show=(n,push)=>{
+    cur=n;const wk=WEEKS[n-1],mo=MONTHS[wk.m-1];
+    mEl.innerHTML=MONTHS.map(x=>`<button type="button" role="tab" aria-selected="${x.m===mo.m}" data-m="${x.m}">Month ${x.m}</button>`).join('');
+    hEl.innerHTML=`<small>${esc(mo.dom)} · Emotion training: ${esc(mo.lvl)}</small><h3>Month ${mo.m}: ${esc(mo.title)}</h3><p>${esc(mo.focus)}</p>`;
+    wEl.innerHTML=WEEKS.filter(x=>x.m===mo.m).map(x=>`<button type="button" role="tab" aria-selected="${x.w===n}" data-w="${x.w}" class="${store.get('lwd-done-'+x.w)?'done':''}"><b>Week ${x.w}</b><span>${esc(x.ref)}</span></button>`).join('');
+    const done=!!store.get('lwd-done-'+n);
+    lEl.innerHTML=`<div class="top"><small>Week ${n} of 48 · Month ${mo.m}</small></div>
+      <h3>${esc(wk.ref)}</h3>
+      <p class="word">${esc(wk.word)}</p>
+      <div class="lgrid">
+        <div><b>This week's emotion</b><span class="emo">${esc(wk.card)}</span><p>${esc(wk.drill)}</p></div>
+        <div><b>This week's practice</b><p>${esc(wk.practice)}</p></div>
+      </div>
+      <h3 style="font-size:24px;margin-bottom:14px">Reflect</h3>
+      <ol class="qs">${wk.q.map((q,i)=>`<li><label for="q${n}-${i}">${i+1}. ${esc(q)}</label><textarea id="q${n}-${i}" data-k="lwd-a-${n}-${i}" placeholder="Write your answer. It stays on this device only."></textarea></li>`).join('')}</ol>
+      <div class="lfoot">
+        <div class="nav"><button type="button" id="prev" ${n===1?'disabled':''}>← Week ${n-1||''}</button><button type="button" id="next" ${n===48?'disabled':''}>Week ${n<48?n+1:''} →</button></div>
+        <button type="button" class="mark" id="mark" aria-pressed="${done}">${done?'Week completed ✓':'Mark week complete'}</button>
+        <small>Your answers are saved only in this browser. Want to talk them through? <a href="#connect">Meet with Billy</a>.</small>
+      </div>`;
+    lEl.querySelectorAll('textarea').forEach(t=>{t.value=store.get(t.dataset.k)||'';t.addEventListener('input',()=>store.set(t.dataset.k,t.value))});
+    document.getElementById('prev').onclick=()=>go(n-1);
+    document.getElementById('next').onclick=()=>go(n+1);
+    document.getElementById('mark').onclick=()=>{const d=!store.get('lwd-done-'+n);store.set('lwd-done-'+n,d?'1':'');show(n)};
+    if(push){try{history.replaceState(null,'','#week-'+n)}catch(e){}}
+  };
+  const go=n=>{show(n,true);lEl.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})};
+  mEl.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;const first=WEEKS.find(x=>x.m===Number(b.dataset.m)).w;show(first,true)});
+  wEl.addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b)go(Number(b.dataset.w))});
+  window.addEventListener('hashchange',()=>{const n=fromHash();if(n&&n!==cur)show(n)});
+  const h=fromHash();
+  let start=h||1;
+  if(!h){for(let i=1;i<=48;i++){if(!store.get('lwd-done-'+i)){start=i;break}}}
+  show(start,false);
+  if(h)setTimeout(()=>document.getElementById('study').scrollIntoView(),50);
+}
+
+</script>
+<script>
+{
+  const amounts=[50,100,250,'Other'];
+  let amt=100,monthly=false;
+  const box=document.getElementById('amts'),btn=document.getElementById('giveBtn');
+  const render=()=>{
+    box.innerHTML=amounts.map(a=>`<button type="button" class="amt" data-a="${a}" aria-pressed="${a===amt}">${typeof a==='number'?'$'+a:a}</button>`).join('');
+    btn.textContent=amt==='Other'?(monthly?'Give monthly':'Give now'):`Give $${amt}${monthly?' a month':''}`;
+  };
+  box.addEventListener('click',e=>{const b=e.target.closest('.amt');if(!b)return;const v=b.dataset.a;amt=v==='Other'?v:Number(v);render();});
+  const once=document.getElementById('once'),mon=document.getElementById('monthly');
+  const setM=m=>{monthly=m;once.setAttribute('aria-pressed',!m);mon.setAttribute('aria-pressed',m);render();};
+  once.addEventListener('click',()=>setM(false));mon.addEventListener('click',()=>setM(true));
+  render();
+  document.querySelectorAll('[data-topic]').forEach(el=>el.addEventListener('click',()=>{document.getElementById('topic').value=el.dataset.topic}));
+  const f=document.getElementById('form'),sent=document.getElementById('sent');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const n=f.name.value.trim(),t=f.topic.value,m=f.msg.value.trim();
+    const href='mailto:hello@billymetzministries.org?subject='+encodeURIComponent(t+' – '+n)+'&body='+encodeURIComponent(m+'\n\n'+n+'\n'+f.email.value);
+    sent.textContent='';
+    const p=document.createElement('p');p.textContent='Thanks, '+(n||'friend')+'. Your email app should open with your note ready to send. If it doesn’t, email hello@billymetzministries.org directly.';
+    const a=document.createElement('a');a.href=href;a.className='btn gold';a.textContent='Open email';
+    sent.append(p,a);sent.classList.add('show');
+    try{location.href=href}catch(err){}
+  });
+}
+</script>
+</body>
+</html>
