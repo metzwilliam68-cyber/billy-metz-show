@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "(?:www\\.)?billymetzministries\\.org" }],
+      "destination": "/ministries/:path*"
+    }
+  ]
+}
