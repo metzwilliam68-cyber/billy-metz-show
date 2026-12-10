@@ -4,230 +4,180 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Billy Metz Show | Living With Dignity</title>
-<meta name="description" content="The Billy Metz Show: Living With Dignity. Conversations with successful men about faith, business, family and identity in Jesus. Hosted by Billy Metz.">
+<meta name="description" content="The Billy Metz Show: Living With Dignity. Honest conversations with men about faith, work, family and what it means to be enough. Hosted by Billy Metz.">
 <link rel="canonical" href="https://www.billymetzshow.com/">
 <meta property="og:title" content="The Billy Metz Show | Living With Dignity">
-<meta property="og:description" content="Conversations with successful men about faith, business, family and identity in Jesus. Hosted by Billy Metz.">
+<meta property="og:description" content="Honest conversations with men about faith, work, family and what it means to be enough.">
 <meta property="og:url" content="https://www.billymetzshow.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://www.billymetzshow.com/images/billy-suit.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#141838;--navy2:#1C2150;--gold:#B38E3A;--gold-l:#D9B866;--gold-d:#7A5E1E;--cream:#F4F1E8;--paper:#FFFFFF;--ink:#141838;--soft:#3A3D5C;--mute:#A9A69C;--lt:#D8D4C8;--line:#DDD7C6}
+:root{--navy:#141838;--gold:#B38E3A;--gold-d:#7A5E1E;--cream:#F6F3EC;--ink:#1B1E36;--soft:#4A4D63;--line:#E3DCCB}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Inter",system-ui,sans-serif;background:var(--navy);color:var(--cream);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--cream);color:var(--ink);font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
 img{display:block;max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-h1,h2,h3,.display{font-family:"Anton",Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.02;text-transform:uppercase}
-.eyebrow{font-weight:700;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-.light .eyebrow{color:var(--gold-d)}
-.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16px;padding:16px 26px;border-radius:4px;transition:.18s}
-.btn.gold{background:var(--gold);color:var(--navy)}
-.btn.gold:hover{background:var(--gold-l)}
-.btn.line{border:2px solid var(--cream);color:var(--cream);padding:14px 24px}
-.btn.line:hover{background:var(--cream);color:var(--navy)}
-.btn.navy{background:var(--navy);color:var(--cream)}
-.btn.navy:hover{background:var(--navy2)}
-.rule{width:110px;height:5px;background:var(--gold)}
-section{padding:96px 0}
-.light{background:var(--cream);color:var(--ink)}
-.white{background:var(--paper);color:var(--ink)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+.narrow{max-width:720px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+em{font-family:"Source Serif 4",Georgia,serif}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(20,24,56,.97);border-bottom:1px solid rgba(179,142,58,.35)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:76px;gap:20px}
-.logo{font-family:"Anton",Impact,sans-serif;font-size:24px;letter-spacing:.03em;line-height:1;color:var(--cream)}
-.logo small{display:block;font-family:"Inter",sans-serif;font-weight:700;font-size:10px;letter-spacing:.3em;color:var(--gold);margin-top:5px}
-.links{display:flex;gap:30px;font-weight:600;font-size:15px;color:var(--lt)}
-.links a:hover{color:var(--gold-l)}
-nav .btn{padding:12px 20px;font-size:14px}
-@media(max-width:940px){.links{display:none}}
-nav .btn{white-space:nowrap}
-@media(max-width:480px){.logo{font-size:19px}.logo small{font-size:9px;letter-spacing:.2em}nav .btn{padding:10px 14px;font-size:13px}}
+nav{background:var(--navy);color:#EDE8DC}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px;gap:16px}
+.logo{font-family:"Anton",Impact,sans-serif;font-size:22px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:#F4F1E8;line-height:1}
+.logo span{color:var(--gold)}
+nav .right{display:flex;gap:26px;align-items:center;font-size:15px}
+nav .right a{text-decoration:none;color:#D8D4C8}
+nav .right a:hover{color:#fff}
+nav .right a.spot{color:var(--navy);background:var(--gold);padding:9px 16px;border-radius:3px;font-weight:600;white-space:nowrap}
+@media(max-width:640px){nav .right a.hide{display:none}.logo{font-size:18px}}
 
 /* hero */
-.hero{padding:64px 0 88px}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
-.hero h1{font-size:clamp(52px,7vw,92px);margin:18px 0 0}
-.hero h1 span{color:var(--gold)}
-.hero .rule{margin:28px 0}
-.hero p.lede{font-size:20px;color:var(--lt);max-width:580px;margin-bottom:34px}
-.ctas{display:flex;gap:14px;flex-wrap:wrap}
-.hero .by{margin-top:28px;font-size:15px;color:var(--mute)}
-.frame{position:relative}
-.frame::before{content:"";position:absolute;top:18px;left:18px;right:-18px;bottom:-18px;border:2px solid var(--gold);border-radius:4px}
-.frame img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:48px}.frame{max-width:420px}}
+.hero{background:var(--navy);color:#F4F1E8;padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.4vw,62px);margin-bottom:24px}
+.hero h1 i{color:var(--gold);font-style:italic}
+.hero p{color:#D8D4C8;margin-bottom:16px;max-width:560px}
+.hero .sig{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:22px;color:#F4F1E8;margin:22px 0 30px}
+.hero .actions{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);text-decoration:none;font-weight:600;padding:14px 22px;border-radius:3px}
+.btn:hover{background:#CFAA55}
+.hero .actions a.plain{color:#F4F1E8;text-underline-offset:4px}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+.hero figcaption{font-size:14px;color:#A9A69C;margin-top:10px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero figure{max-width:380px}}
 
-/* tagline band */
-.band{border-block:1px solid rgba(179,142,58,.35);padding:34px 0;text-align:center}
-.band p{font-family:"Anton",Impact,sans-serif;font-size:clamp(22px,3vw,32px);letter-spacing:.06em;text-transform:uppercase}
-.band span{color:var(--gold)}
+section{padding:84px 0}
+.sec-title{font-size:clamp(30px,3.6vw,40px);margin-bottom:10px}
+.sec-sub{color:var(--soft);margin-bottom:36px;max-width:640px}
 
-/* episodes */
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
-.sec-head h2{font-size:clamp(40px,5vw,60px);margin-top:12px}
-.sec-head a{font-weight:700;color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:2px}
-.eps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.ep{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:.18s}
-.ep:hover{transform:translateY(-4px);box-shadow:0 18px 36px -20px rgba(20,24,56,.45)}
-.ep .top{background:var(--navy);color:var(--cream);padding:20px 20px 18px;min-height:132px;display:flex;flex-direction:column;justify-content:space-between;border-bottom:4px solid var(--gold)}
-.ep .tag{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-l)}
-.ep .guest{font-family:"Anton",Impact,sans-serif;font-size:28px;line-height:1.02;text-transform:uppercase}
-.ep .body{padding:18px 20px 22px}
-.ep h3{font-family:"Inter",sans-serif;text-transform:none;letter-spacing:-.01em;font-weight:700;font-size:17px;line-height:1.3;margin-bottom:6px}
-.ep p{font-size:14px;line-height:1.5;color:var(--soft)}
-.ep.study .top{background:var(--gold);color:var(--navy);border-bottom-color:var(--navy)}
-.ep.study .tag{color:var(--navy)}
-@media(max-width:980px){.eps{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.eps{grid-template-columns:1fr}}
+/* episode list */
+.eplist{list-style:none;border-top:1px solid var(--line)}
+.eplist li{border-bottom:1px solid var(--line)}
+.eplist a{display:grid;grid-template-columns:200px 1fr auto;gap:24px;align-items:baseline;padding:22px 4px;text-decoration:none}
+.eplist a:hover{background:#EFEADF}
+.eplist .who{font-weight:600}
+.eplist .who small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.eplist h3{font-size:22px;margin-bottom:4px}
+.eplist p{font-size:16px;color:var(--soft);line-height:1.55}
+.eplist .go{font-size:14px;color:var(--gold-d);font-weight:600;white-space:nowrap}
+@media(max-width:720px){.eplist a{grid-template-columns:1fr;gap:4px}.eplist .go{display:none}}
+.more{margin-top:24px;font-weight:600}
+.more a{color:var(--gold-d);text-underline-offset:4px}
 
-/* formats */
-.formats{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}
-.fmt{border:1px solid var(--line);border-radius:4px;padding:34px;background:var(--paper)}
-.fmt h3{font-size:30px;margin:10px 0 10px}
-.fmt p{color:var(--soft);margin-bottom:16px}
-.fmt a{font-weight:700;border-bottom:2px solid var(--gold);padding-bottom:2px}
-@media(max-width:800px){.formats{grid-template-columns:1fr}}
+/* quotes */
+.quotes{background:#fff;border-block:1px solid var(--line)}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:44px 56px}
+.qgrid blockquote{font-family:"Source Serif 4",Georgia,serif;font-size:23px;line-height:1.45}
+.qgrid cite{display:block;font-family:"Inter",sans-serif;font-style:normal;font-size:15px;color:var(--soft);margin-top:10px}
+@media(max-width:760px){.qgrid{grid-template-columns:1fr}}
 
-/* talk */
-.talk .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
-.talk h2{font-size:clamp(40px,5vw,60px);margin:12px 0 18px}
-.talk .intro p{color:var(--lt)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.chips span{border:1px solid rgba(179,142,58,.55);border-radius:3px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--lt)}
-.qs{border-top:1px solid rgba(179,142,58,.35)}
-.q{padding:26px 0;border-bottom:1px solid rgba(179,142,58,.35);display:grid;grid-template-columns:64px 1fr;gap:10px}
-.q .n{font-family:"Anton",Impact,sans-serif;font-size:32px;color:var(--gold);line-height:1}
-.q h3{font-size:28px;margin-bottom:8px}
-.q p{color:var(--lt);font-size:16px}
-@media(max-width:860px){.talk .wrap{grid-template-columns:1fr;gap:32px}}
+/* study */
+.study .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.study p{color:var(--soft);margin-bottom:16px}
+.study ul{list-style:none;border-left:3px solid var(--gold);padding-left:22px}
+.study li{margin-bottom:12px}
+.study li b{font-weight:600}
+@media(max-width:760px){.study .wrap{grid-template-columns:1fr;gap:28px}}
 
-/* quote */
-.quote{text-align:center;padding:100px 0}
-.quote blockquote{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:clamp(32px,4.6vw,58px);line-height:1.08;max-width:960px;margin:0 auto}
-.quote blockquote span{color:var(--gold)}
-.quote cite{display:block;margin-top:24px;font-style:normal;font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:13px;color:var(--gold)}
+/* close */
+.close{background:var(--navy);color:#F4F1E8;text-align:center}
+.close h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+.close h2 i{color:var(--gold)}
+.close p{color:#D8D4C8;max-width:560px;margin:0 auto 28px}
 
-/* host */
-.host .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
-.host h2{font-size:clamp(40px,5vw,60px);margin:12px 0 14px}
-.host .lede{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:24px;letter-spacing:.02em;color:var(--gold-d);margin-bottom:20px}
-.host p{color:var(--soft);margin-bottom:16px}
-.host p em{color:var(--ink)}
-.host img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
-.metz{margin-top:26px;border:1px solid var(--line);border-left:0;border-top:4px solid var(--navy);background:var(--paper);padding:24px 26px;border-radius:4px}
-.metz h3{font-size:24px;margin-bottom:8px;color:var(--navy)}
-.metz p{margin:0;font-size:16px}
-@media(max-width:860px){.host .wrap{grid-template-columns:1fr;gap:36px}.host img{max-width:420px}}
-
-/* assessment */
-.assess .box{border:2px solid var(--gold);border-radius:4px;padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
-.assess h2{font-size:clamp(38px,4.6vw,56px);margin:12px 0 16px}
-.assess p{color:var(--lt);margin-bottom:14px}
-.facts{display:grid;gap:12px}
-.fact{background:var(--navy2);border-radius:4px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center}
-.fact b{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:38px;color:var(--gold);line-height:1}
-.fact span{font-weight:600;color:var(--lt)}
-.fine{font-size:13px;color:var(--mute);margin-top:12px}
-@media(max-width:860px){.assess .box{grid-template-columns:1fr;padding:32px 22px}}
-
-/* guest */
-.guestcta{text-align:center}
-.guestcta h2{font-size:clamp(38px,4.6vw,56px);margin:12px 0 16px}
-.guestcta p{color:var(--soft);max-width:620px;margin:0 auto 28px}
-
-footer{border-top:1px solid rgba(179,142,58,.35);color:var(--mute);padding:44px 0;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
-footer .links2{display:flex;gap:22px;flex-wrap:wrap}
-footer a:hover{color:var(--gold-l)}
+footer{background:var(--navy);color:#A9A69C;border-top:1px solid rgba(179,142,58,.3);padding:30px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer a{color:#A9A69C;text-decoration:none;margin-right:18px}
+footer a:hover{color:#fff}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <a class="logo" href="#top">The Billy Metz Show<small>Living With Dignity</small></a>
-  <div class="links"><a href="#episodes">Episodes</a><a href="#talk">Topics</a></div>
-  <a class="btn gold" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">Listen on Spotify</a>
+  <a class="logo" href="#top">The Billy Metz Show</a>
+  <div class="right"><a class="hide" href="#episodes">Episodes</a><a class="hide" href="#study">Bible study</a><a class="spot" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">Listen on Spotify</a></div>
 </div></nav>
 
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="eyebrow">The Billy Metz Show · Living With Dignity</div>
-      <h1>You won. So why doesn't it feel like <span>enough?</span></h1>
-      <div class="rule"></div>
-      <p class="lede">Honest conversations with successful men about faith, business, family and identity in Jesus: what success cost them, what it didn't give them, and where God met them.</p>
-      <div class="ctas">
-        <a class="btn gold" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">▶ Listen on Spotify</a>
-        <a class="btn line" href="#episodes">Latest episodes</a>
+      <h1>For the man who's done well and still wonders if he's <i>enough.</i></h1>
+      <p>I spent years tying my worth to my numbers. Every slow week felt like proof I wasn't enough. What changed me wasn't a better quarter. It was finding out I was loved before I'd done anything at all.</p>
+      <p>So I started sitting down with men I respect, business owners, advisors, leaders and friends, and asking them the questions most of us never get asked. About work and money. About marriage and kids. About God, and where he actually met them.</p>
+      <div class="sig">— Billy</div>
+      <div class="actions">
+        <a class="btn" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">Listen on Spotify</a>
+        <a class="plain" href="#episodes">See recent episodes</a>
       </div>
-      <p class="by">Hosted by Billy Metz · New conversations every week</p>
     </div>
-    <div class="frame"><img src="images/billy-suit.jpg" alt="Billy Metz, host of The Billy Metz Show"></div>
+    <figure>
+      <img src="images/billy-suit.jpg" alt="Billy Metz">
+      <figcaption>Billy Metz, host. Husband to Claire. Recovering scoreboard-checker.</figcaption>
+    </figure>
   </div>
 </header>
 
-<div class="band"><div class="wrap"><p>God loves you. <span>You've always been enough.</span></p></div></div>
-
-<section class="light" id="episodes">
+<section id="episodes">
   <div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Latest Episodes</div><h2>Pull up a chair.</h2></div><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">All episodes on Spotify →</a></div>
-    <div class="eps">
-      <a class="ep study" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="top"><span class="tag">Bible Study · Week 2</span><span class="guest">Ephesians 1</span></div><div class="body"><h3>Every Verb Is God's</h3><p>Blessed, chosen, adopted, sealed, and when pride turns into worth-proving.</p></div></a>
-      <a class="ep" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="top"><span class="tag">Conversation · 34 min</span><span class="guest">Tyson Pointer</span></div><div class="body"><h3>Embrace the Pain Cave</h3><p>Perseverance, shortening your ruts, and why comfort is the enemy.</p></div></a>
-      <a class="ep" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="top"><span class="tag">Conversation · 22 min</span><span class="guest">Mitch Schrenk</span></div><div class="body"><h3>What Jesus Won't Ask You About</h3><p>44 years in wealth management, nearly 50 years of marriage, and hope in Jesus.</p></div></a>
-      <a class="ep" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="top"><span class="tag">Conversation · 30 min</span><span class="guest">Eli Steger</span></div><div class="body"><h3>Take Care of Your People</h3><p>Leading at 25, a police officer's son, and integrity when no one's watching.</p></div></a>
-      <a class="ep" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="top"><span class="tag">Conversation · 32 min</span><span class="guest">John Payne</span></div><div class="body"><h3>Broke at 30, Found at the Trash Can</h3><p>An entrepreneur's mustard-seed faith and Jesus as your business partner.</p></div></a>
-      <a class="ep study" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="top"><span class="tag">Bible Study · Week 1</span><span class="guest">Matthew 3</span></div><div class="body"><h3>Named Before the Wilderness</h3><p>The Father speaks before the work. Two kinds of dignity, and the Sonship Line.</p></div></a>
-      <a class="ep" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="top"><span class="tag">Conversation · 37 min</span><span class="guest">Brett Fleming</span></div><div class="body"><h3>Redefining Success</h3><p>What success really means when the scoreboard stops satisfying.</p></div></a>
-      <a class="ep" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="top"><span class="tag">Conversation · 26 min</span><span class="guest">Keegan Martin</span></div><div class="body"><h3>You Are Enough</h3><p>Worth, identity, and what God says about you.</p></div></a>
-    </div>
-
-    <div class="formats">
-      <div class="fmt"><div class="eyebrow">Conversations</div><h3>Successful men. Honest answers.</h3><p>Business owners, executives, advisors and young professionals on how they built their careers, what it cost them, and how faith changed what success means.</p><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">Listen on Spotify</a></div>
-      <div class="fmt"><div class="eyebrow">Living With Dignity Bible Study</div><h3>48 weeks. One walk.</h3><p>A short weekly episode: one passage of Scripture, one emotion to name, one practice and one honest question to take into your week, alone or with a few brothers.</p><a href="https://www.billymetzministries.org/#study" target="_blank" rel="noopener">Follow the study</a></div>
-    </div>
+    <h2 class="sec-title">Recent episodes</h2>
+    <p class="sec-sub">Real conversations, mostly unedited. Grab a coffee (or a cigar) and pick one.</p>
+    <ul class="eplist">
+      <li><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="who">Bible Study, Week 2<small>Ephesians 1</small></div><div><h3>Every Verb Is God's</h3><p>Paul writes from prison to a city that measured men by money. Blessed, chosen, adopted, sealed, and none of it earned.</p></div><span class="go">Listen →</span></a></li>
+      <li><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="who">Tyson Pointer<small>Wealth strategist</small></div><div><h3>Embrace the Pain Cave</h3><p>From selling Cutco knives to batting .417 to losing baseball. Why Tyson is more afraid of comfort than struggle.</p></div><span class="go">Listen →</span></a></li>
+      <li><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="who">Mitch Schrenk<small>Retired wealth advisor</small></div><div><h3>What Jesus Won't Ask You About</h3><p>A marriage that almost didn't make it, a son who went off track, and nearly 50 years of learning to put his hope in Jesus.</p></div><span class="go">Listen →</span></a></li>
+      <li><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="who">Eli Steger<small>Sales manager</small></div><div><h3>Take Care of Your People</h3><p>Leading a team at 25, growing up a cop's kid, and the line from his dad he still lives by.</p></div><span class="go">Listen →</span></a></li>
+      <li><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="who">John Payne<small>Entrepreneur</small></div><div><h3>Broke at 30, Found at the Trash Can</h3><p>His business failed and his savings were gone. Then a friend asked him one strange question: "Do you tithe?"</p></div><span class="go">Listen →</span></a></li>
+      <li><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="who">Bible Study, Week 1<small>Matthew 3</small></div><div><h3>Named Before the Wilderness</h3><p>Before Jesus preached a sermon, the Father called him beloved. Most of us live that backwards.</p></div><span class="go">Listen →</span></a></li>
+      <li><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="who">Brett Fleming</div><div><h3>Redefining Success</h3><p>What success means once the scoreboard stops satisfying.</p></div><span class="go">Listen →</span></a></li>
+      <li><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener"><div class="who">Keegan Martin</div><div><h3>You Are Enough</h3><p>Worth, identity and what God says about you.</p></div><span class="go">Listen →</span></a></li>
+    </ul>
+    <p class="more"><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">Every episode is on Spotify →</a></p>
   </div>
 </section>
 
-<section class="talk" id="talk">
+<section class="quotes">
   <div class="wrap">
-    <div class="intro">
-      <div class="eyebrow">What We Talk About</div>
-      <h2>Faith, business and the life underneath.</h2>
-      <p>Every guest has done well by the world's measure. We talk about the work, the deals and the leadership, and then about what's underneath: the striving, the moments that cracked them open, and what it means to know you're a beloved son of God.</p>
-      <div class="chips"><span>Faith</span><span>Business &amp; leadership</span><span>Success</span><span>Burnout</span><span>Identity</span><span>Marriage &amp; family</span><span>Fatherhood</span><span>Brotherhood</span><span>Prayer</span></div>
-    </div>
-    <div class="qs">
-      <div class="q"><div class="n">01</div><div><h3>Success &amp; the scoreboard</h3><p>The deal closed, the title came, the house got bigger. So why does it still feel like it's not enough? The gap between achievement and worth.</p></div></div>
-      <div class="q"><div class="n">02</div><div><h3>What keeps us away</h3><p>Pride, shame, fear, busyness and numbness. The things men carry quietly that keep them at arm's length from God and from the people they love.</p></div></div>
-      <div class="q"><div class="n">03</div><div><h3>Family at home</h3><p>Marriage, kids and the father who shaped us. Who sees you when the wins stop counting?</p></div></div>
-      <div class="q"><div class="n">04</div><div><h3>Deeply beloved</h3><p>How each guest came to know he is God's: loved before he performed anything, fully known, and called by name.</p></div></div>
+    <h2 class="sec-title" style="margin-bottom:36px">A few things guests have said</h2>
+    <div class="qgrid">
+      <div><blockquote>"I said, consider me seeking. It's the best I can do right now."</blockquote><cite>John Payne, on the day his faith was the size of a mustard seed</cite></div>
+      <div><blockquote>"He's not gonna ask us what kind of home we lived in, what kind of car we drove, how many promotions we got."</blockquote><cite>Mitch Schrenk, on meeting Jesus one day</cite></div>
+      <div><blockquote>"If life's easy right now, go make it hard. We grow the most in discomfort."</blockquote><cite>Tyson Pointer</cite></div>
+      <div><blockquote>"Integrity is doing what's right when no one's watching."</blockquote><cite>Eli Steger, quoting his dad, a police officer for 32 years</cite></div>
     </div>
   </div>
 </section>
 
-<section class="quote light">
+<section class="study" id="study">
   <div class="wrap">
-    <blockquote>If I'm enough, then I'll be loved. <span>I'm loved, so I'm enough.</span></blockquote>
-    <cite>The shift this show is about</cite>
+    <div>
+      <h2 class="sec-title">The Living With Dignity Bible Study</h2>
+      <p>Some weeks it's just me. I'm walking through a 48-week study for men, one short episode at a time.</p>
+      <p>Do it alone on a walk, or text the question to a couple of buddies and talk about it. Either way, fine isn't an answer.</p>
+      <p class="more"><a href="https://www.billymetzministries.org/#study" target="_blank" rel="noopener">Follow along with the study →</a></p>
+    </div>
+    <ul>
+      <li><b>One passage</b> of Scripture</li>
+      <li><b>One emotion</b> to name honestly</li>
+      <li><b>One practice</b> for the week</li>
+      <li><b>One question</b> to answer, ideally with a brother or two</li>
+    </ul>
   </div>
 </section>
 
-<section class="guestcta light">
+<section class="close">
   <div class="wrap">
-    <div class="eyebrow">Never miss an episode</div>
-    <h2>Follow the show on Spotify.</h2>
-    <p>New conversations and a new week of the Living With Dignity Bible Study, every week.</p>
-    <a class="btn navy" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">▶ Follow on Spotify</a>
+    <h2>God loves you. <i>You've always been enough.</i></h2>
+    <p>That's how every episode ends. If you need to hear it more than once a week, follow the show.</p>
+    <a class="btn" href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">Follow on Spotify</a>
   </div>
 </section>
 
-<footer><div class="wrap"><div class="logo">The Billy Metz Show<small>Living With Dignity</small></div><div class="links2"><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">Spotify</a><a href="https://www.youtube.com/@BillyMetz12" target="_blank" rel="noopener">YouTube</a><a href="https://assess.billymetzshow.com" target="_blank" rel="noopener">Assessment</a><a href="https://www.billymetzministries.org" target="_blank" rel="noopener">Billy Metz Ministries</a></div><div>© 2026 Billy Metz · Faith · Business · Dignity</div></div></footer>
+<footer><div class="wrap"><div><a href="https://open.spotify.com/show/2bNatP5SHGq78Tx3eQH3RD" target="_blank" rel="noopener">Spotify</a><a href="https://www.youtube.com/@BillyMetz12" target="_blank" rel="noopener">YouTube</a><a href="https://assess.billymetzshow.com" target="_blank" rel="noopener">Assessment</a><a href="https://www.billymetzministries.org" target="_blank" rel="noopener">Billy Metz Ministries</a></div><div>© 2026 The Billy Metz Show</div></div></footer>
 </body>
 </html>
